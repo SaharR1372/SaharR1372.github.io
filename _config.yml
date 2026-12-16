@@ -17,7 +17,9 @@ resume: /files/Sahar-Rahimi-resume.pdf
 
 author:
   name: "Sahar Rahimi Malakshan"
-  email: "sr00033@mix.wvu.edu"
+  # The Email buttons use the first address; both are listed on the home and CV pages.
+  email: "rahimisahar021@gmail.com"
+  email_2: "sr00033@mix.wvu.edu"
   scholar: "https://scholar.google.com/citations?user=EIwfFsQAAAAJ&hl=en"
   github: "https://github.com/SaharR1372"
   linkedin: "https://www.linkedin.com/in/sahar-rahimi-malakshan"

@@ -10,6 +10,7 @@ redirect_from:
   <a class="btn primary" href="{{ site.resume | relative_url }}">{% include icon.html name="file" %}Download resume (PDF)</a>
   <a class="btn" href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %}Email</a>
 </p>
+<p class="emails">Email: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>{% if site.author.email_2 %} · <a href="mailto:{{ site.author.email_2 }}">{{ site.author.email_2 }}</a>{% endif %}</p>
 
 <section>
   <h2>Education</h2>

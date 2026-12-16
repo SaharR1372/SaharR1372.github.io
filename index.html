@@ -10,8 +10,7 @@ redirect_from:
     <h1>{{ site.title }}</h1>
     <p class="tagline">{{ site.tagline }}</p>
     <p>
-      I am an applied scientist working on computer vision and generative AI. I earned my
-      Ph.D. in Electrical Engineering from
+      I earned my Ph.D. in Electrical Engineering from
       <a href="https://lcsee.statler.wvu.edu/">West Virginia University</a> in December 2026,
       supervised by <a href="https://nassernasrabadi.faculty.wvu.edu/">Prof. Nasser Nasrabadi</a>
       and <a href="https://scholar.google.com/citations?user=bs7GcS0AAAAJ&amp;hl=en">Dr. Jeremy M. Dawson</a>.
@@ -30,6 +29,7 @@ redirect_from:
       <a class="btn" href="{{ site.author.github }}">{% include icon.html name="github" %}GitHub</a>
       <a class="btn" href="{{ site.author.linkedin }}">{% include icon.html name="linkedin" %}LinkedIn</a>
     </p>
+    <p class="emails">Email: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>{% if site.author.email_2 %} · <a href="mailto:{{ site.author.email_2 }}">{{ site.author.email_2 }}</a>{% endif %}</p>
   </div>
   <img class="portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of {{ site.title }}" width="640" height="640">
 </section>

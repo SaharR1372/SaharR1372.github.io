@@ -94,6 +94,9 @@ img { max-width: 100%; height: auto; display: block; }
 .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 
+.emails { margin: 14px 0 0; font-size: .93rem; color: var(--muted); }
+.emails a { white-space: nowrap; }
+
 /* At-a-glance strip */
 
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); }
