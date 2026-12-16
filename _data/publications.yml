@@ -10,6 +10,7 @@
   venue: "Under review at ICLR 2027"
   short: "ICLR 2027"
   status: "under review"
+  me: true
   selected: true
 
 - title: "GIF: Generative Inspiration for Face Recognition at Scale"

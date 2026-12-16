@@ -15,7 +15,7 @@ It is a small Jekyll site with no theme: GitHub Pages rebuilds it on every push 
 | Projects and their screenshots | `_data/projects.yml`, images in `images/` (1280x720) |
 | Home page introduction | `index.html` |
 | Name, tagline, links, "open to roles" badge | `_config.yml` |
-| Résumé PDF | replace `files/Sahar-Rahimi-resume.pdf` (keep the file name) |
+| Resume PDF | replace `files/Sahar-Rahimi-resume.pdf` (keep the file name) |
 | Profile photo | replace `images/profile.jpg` (square) |
 | Colours and fonts | the variables at the top of `assets/css/site.css` |
 | Menu | `_data/navigation.yml` |

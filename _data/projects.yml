@@ -5,10 +5,10 @@
 - title: "Generative Vision Atlas"
   category: research
   label: "Living research atlas"
-  image: /images/genai-atlas.jpg
+  image: /images/genai-atlas-2026-12.jpg
   url: "https://saharr1372.github.io/genai-atlas/"
   code: "https://github.com/SaharR1372/genai-atlas"
-  summary: "A living atlas of modern generative vision, organized around the design bets that split the field. Its central question is where generation should happen: in a compression code, in a foundation model's features, in discrete tokens, or in raw pixels."
+  summary: "Modern image generation, mapped by idea: the papers behind today's image generators, organized by the design bets that connect them and explained from the papers themselves. The biggest open bet is where generation should happen: in a compression code, a foundation model's features, discrete tokens, or raw pixels."
   points:
     - "240+ papers on an interactive map, grouped into research lines by the bet each one makes"
     - "Covers vision encoders, vision-language and unified models, image generation and editing, and medical imaging"
@@ -30,7 +30,7 @@
 
 - title: "AnatomyPath"
   category: side
-  label: "Side project"
+  label: "Personal project"
   image: /images/anatomypath.jpg
   url: "https://saharr1372.github.io/AnatomyKnowledge/"
   code: "https://github.com/SaharR1372/AnatomyKnowledge"

@@ -10,14 +10,14 @@ redirect_from:
   - /portfolio/anatomy-learning-platform/
 ---
 <section>
-  <h2>Research</h2>
+  <h2>Living literature reviews</h2>
   <div class="cards">
     {% for p in site.data.projects %}{% if p.category == "research" %}{% include project.html project=p wide=true detail=true %}{% endif %}{% endfor %}
   </div>
 </section>
 
 <section>
-  <h2>Side projects</h2>
+  <h2>Just for fun</h2>
   <div class="cards">
     {% for p in site.data.projects %}{% if p.category != "research" %}{% include project.html project=p wide=true detail=true %}{% endif %}{% endfor %}
   </div>

@@ -13,7 +13,8 @@ redirect_from:
       I am an applied scientist working on computer vision and generative AI. I earned my
       Ph.D. in Electrical Engineering from
       <a href="https://lcsee.statler.wvu.edu/">West Virginia University</a> in December 2026,
-      advised by <a href="https://nassernasrabadi.faculty.wvu.edu/">Prof. Nasser Nasrabadi</a>.
+      supervised by <a href="https://nassernasrabadi.faculty.wvu.edu/">Prof. Nasser Nasrabadi</a>
+      and <a href="https://scholar.google.com/citations?user=bs7GcS0AAAAJ&amp;hl=en">Dr. Jeremy M. Dawson</a>.
     </p>
     <p>
       Over five years of machine learning research, I have developed and evaluated models for
@@ -23,7 +24,7 @@ redirect_from:
       CVPR, ECCV, and WACV.
     </p>
     <p class="actions">
-      <a class="btn primary" href="{{ site.resume | relative_url }}">{% include icon.html name="file" %}Résumé (PDF)</a>
+      <a class="btn primary" href="{{ site.resume | relative_url }}">{% include icon.html name="file" %}Resume (PDF)</a>
       <a class="btn" href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %}Email</a>
       <a class="btn" href="{{ site.author.scholar }}">{% include icon.html name="scholar" %}Scholar</a>
       <a class="btn" href="{{ site.author.github }}">{% include icon.html name="github" %}GitHub</a>
@@ -76,14 +77,12 @@ redirect_from:
 
 <section id="projects">
   <div class="section-head">
-    <h2>Projects</h2>
-    <a class="more" href="{{ '/projects/' | relative_url }}">Project details {% include icon.html name="arrow" %}</a>
+    <h2>Research projects</h2>
+    <a class="more" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow" %}</a>
   </div>
-  <p class="section-intro">Two living literature reviews I build and maintain, and one thing I made for fun.</p>
+  <p class="section-intro">Two living literature reviews I build and maintain: interactive maps of a research field, updated as new papers appear.</p>
   <div class="cards">
-    {% for p in site.data.projects %}
-      {% if p.category == "research" %}{% include project.html project=p %}{% else %}{% include project.html project=p wide=true %}{% endif %}
-    {% endfor %}
+    {% for p in site.data.projects %}{% if p.category == "research" %}{% include project.html project=p %}{% endif %}{% endfor %}
   </div>
 </section>
 
