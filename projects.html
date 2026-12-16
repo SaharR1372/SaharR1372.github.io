@@ -1,0 +1,24 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+lead: Research tools and side projects I build and maintain.
+redirect_from:
+  - /portfolio/
+  - /portfolio/generative-vision-atlas/
+  - /portfolio/dataset-condensation-atlas/
+  - /portfolio/anatomy-learning-platform/
+---
+<section>
+  <h2>Research</h2>
+  <div class="cards">
+    {% for p in site.data.projects %}{% if p.category == "research" %}{% include project.html project=p wide=true detail=true %}{% endif %}{% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>Side projects</h2>
+  <div class="cards">
+    {% for p in site.data.projects %}{% if p.category != "research" %}{% include project.html project=p wide=true detail=true %}{% endif %}{% endfor %}
+  </div>
+</section>

@@ -1,0 +1,17 @@
+{% assign p = include.project %}
+<article class="card{% if include.wide %} wide{% endif %}">
+  <a class="card-img" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image | relative_url }}" alt="" width="1280" height="720" loading="lazy"></a>
+  <div class="card-body">
+    <p class="eyebrow">{{ p.label }}</p>
+    <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    <p>{{ p.summary }}</p>
+    {% if include.detail and p.points %}
+    <ul>{% for pt in p.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+    {% endif %}
+    <p class="card-links">
+      <a href="{{ p.url }}">Open the site {% include icon.html name="arrow" %}</a>
+      {% if p.extra_url %}<a href="{{ p.extra_url }}">{{ p.extra_label }}</a>{% endif %}
+      {% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
+    </p>
+  </div>
+</article>

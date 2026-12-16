@@ -1,0 +1,31 @@
+# Work and research experience, newest first.
+
+- role: "GenAI Applied Scientist Intern"
+  org: "CCC Intelligent Solutions"
+  url: "https://cccis.com/"
+  place: "Chicago, IL"
+  dates: "Sep 2025 – Aug 2026"
+  points:
+    - "Built an end-to-end pipeline for generating synthetic vehicle images with diffusion and flow matching. Used vision-language models (VLMs) to caption real-world vehicle images for diffusion training."
+    - "Adapted pretrained image-editing models to the vehicle domain by fine-tuning them on real-world vehicle images."
+    - "Evaluated the quality of generated vehicle images and vehicle-image classification performance across different models and inference settings."
+
+- role: "Applied Data Scientist Intern"
+  org: "Mayo Clinic"
+  url: "https://www.mayoclinic.org/"
+  place: "Rochester, MN"
+  dates: "Jan 2025 – Aug 2025"
+  points:
+    - "Applied multiple-instance learning (MIL) to patch embeddings from multiple vision foundation models for slide-level cancer detection and subtyping. Developed embedding-based whole-slide image retrieval."
+    - "Generated synthetic histopathology images with diffusion models to expand training datasets."
+    - "Extracted clinical information from medical reports using large language models."
+
+- role: "Graduate Researcher, Computer Vision and Machine Learning"
+  org: "West Virginia University"
+  url: "https://lcsee.statler.wvu.edu/"
+  place: "Morgantown, WV"
+  dates: "Aug 2021 – Present"
+  points:
+    - "Developed unimodal and multimodal dataset condensation methods to synthesize small, informative training sets from image and image–text datasets. Designed objectives to preserve within-class feature statistics and cross-modal alignment, improving image–text retrieval recall over the strongest generative baseline."
+    - "Developed methods for large-scale face recognition using dynamic label-to-prototype assignment to learn identity embeddings. Improved recognition of low-quality faces through training for robustness to misalignment and quality-aware comparisons of face embeddings."
+    - "Designed reproducible experiments on large-scale, long-tail, and noisy datasets. Performed quantitative evaluation, ablation studies, and error analysis using distributed multi-GPU training."

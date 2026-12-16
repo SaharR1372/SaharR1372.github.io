@@ -1,0 +1,12 @@
+<div class="entries">
+  {% for e in site.data.experience %}
+  <article class="entry">
+    <div class="entry-head">
+      <h3>{{ e.role }}</h3>
+      <span class="when">{{ e.dates }}</span>
+    </div>
+    <p class="org">{% if e.url %}<a href="{{ e.url }}">{{ e.org }}</a>{% else %}{{ e.org }}{% endif %} · {{ e.place }}</p>
+    <ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+  </article>
+  {% endfor %}
+</div>

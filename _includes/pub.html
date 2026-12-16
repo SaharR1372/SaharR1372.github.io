@@ -1,0 +1,17 @@
+{% assign p = include.pub %}
+<li class="pub">
+  <span class="tag">{{ p.short | default: p.year }}</span>
+  <div>
+    <p class="pub-title">
+      {% if p.arxiv %}<a href="{{ p.arxiv }}">{{ p.title }}</a>{% elsif p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+    </p>
+    {% if p.authors %}<p class="pub-authors">{{ p.authors | replace: "Sahar Rahimi Malakshan", "<strong>Sahar Rahimi Malakshan</strong>" | replace: "Sahar Rahimi Malekshan", "<strong>Sahar Rahimi Malekshan</strong>" }}</p>{% endif %}
+    <p class="pub-meta">
+      <span><em>{{ p.venue }}</em>{% if p.year %}, {{ p.year }}{% endif %}</span>
+      {% if p.me %}<span class="chip">First author</span>{% endif %}
+      {% if p.arxiv %}<a href="{{ p.arxiv }}">arXiv</a>{% endif %}
+      {% if p.link %}<a href="{{ p.link }}">Publisher</a>{% endif %}
+      {% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
+    </p>
+  </div>
+</li>

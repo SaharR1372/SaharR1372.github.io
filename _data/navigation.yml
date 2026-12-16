@@ -1,22 +1,6 @@
-# Main navigation. Uncomment an entry to add it back to the menu — the pages
-# for talks, teaching and blog posts were removed along with the AcademicPages
-# placeholder content, so restore those from the upstream theme if you want them.
-main:
-
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Projects"
-    url: /portfolio/
-
-  - title: "CV"
-    url: /cv/
-
-  # - title: "Talks"
-  #   url: /talks/
-
-  # - title: "Teaching"
-  #   url: /teaching/
-
-  # - title: "Blog Posts"
-  #   url: /year-archive/
+- title: "Publications"
+  url: /publications/
+- title: "Projects"
+  url: /projects/
+- title: "CV"
+  url: /cv/

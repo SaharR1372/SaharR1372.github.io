@@ -1,0 +1,41 @@
+# Projects. `category` is "research" or "side". Paper counts are written as
+# "240+" on purpose: the atlases grow daily, so exact numbers go stale.
+# To refresh a screenshot, replace the image in /images/ (1280x720 works best).
+
+- title: "Generative Vision Atlas"
+  category: research
+  label: "Living research atlas"
+  image: /images/genai-atlas.jpg
+  url: "https://saharr1372.github.io/genai-atlas/"
+  code: "https://github.com/SaharR1372/genai-atlas"
+  summary: "A living atlas of modern generative vision, organized around the design bets that split the field. Its central question is where generation should happen: in a compression code, in a foundation model's features, in discrete tokens, or in raw pixels."
+  points:
+    - "240+ papers on an interactive map, grouped into research lines by the bet each one makes"
+    - "Covers vision encoders, vision-language and unified models, image generation and editing, and medical imaging"
+    - "Updated daily from arXiv"
+
+- title: "Dataset Condensation Atlas"
+  category: research
+  label: "Living research atlas"
+  image: /images/dc-atlas.jpg
+  url: "https://saharr1372.github.io/dc-atlas/"
+  code: "https://github.com/SaharR1372/dc-atlas"
+  extra_label: "State of the field"
+  extra_url: "https://saharr1372.github.io/dc-atlas/state-of-the-field/"
+  summary: "A living, citation-accurate atlas of dataset condensation (dataset distillation): how to make a small dataset train like a large one. Organized by setting, paradigm, and method family."
+  points:
+    - "300+ papers across images, image–text pairs, audio, video, graphs, and text"
+    - "A “state of the field” synthesis in six chapters, argued from 130+ papers read in full"
+    - "Numbers always carry the protocol that produced them"
+
+- title: "AnatomyPath"
+  category: side
+  label: "Side project"
+  image: /images/anatomypath.jpg
+  url: "https://saharr1372.github.io/AnatomyKnowledge/"
+  code: "https://github.com/SaharR1372/AnatomyKnowledge"
+  summary: "An evidence-based web app for learning human anatomy, movement, and personal-training fundamentals. I wanted to learn the subject, so I built a tool to learn it with."
+  points:
+    - "Lessons, a muscle and exercise library, flashcards, and quizzes"
+    - "Every lesson and answer links to an authoritative source"
+    - "Built with Next.js, TypeScript, and Prisma"

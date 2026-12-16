@@ -1,0 +1,12 @@
+<div class="entries">
+  {% for e in site.data.education %}
+  <article class="entry">
+    <div class="entry-head">
+      <h3>{{ e.degree }}</h3>
+      <span class="when">{{ e.dates }}</span>
+    </div>
+    <p class="org">{{ e.school }} · {{ e.place }}</p>
+    {% if e.note %}<div class="note">{{ e.note | markdownify }}</div>{% endif %}
+  </article>
+  {% endfor %}
+</div>

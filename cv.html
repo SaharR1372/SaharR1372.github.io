@@ -1,0 +1,43 @@
+---
+layout: page
+title: Curriculum Vitae
+permalink: /cv/
+lead: Applied scientist with a Ph.D. in electrical engineering and five years of machine learning research focused on computer vision and generative AI.
+redirect_from:
+  - /resume/
+---
+<p class="actions">
+  <a class="btn primary" href="{{ site.resume | relative_url }}">{% include icon.html name="file" %}Download résumé (PDF)</a>
+  <a class="btn" href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %}Email</a>
+</p>
+
+<section>
+  <h2>Education</h2>
+  {% include education.html %}
+</section>
+
+<section>
+  <h2>Research and industry experience</h2>
+  {% include experience.html %}
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>Selected papers</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
+  </div>
+  <ul class="pubs">
+    {% assign selected = site.data.publications | where: "selected", true %}
+    {% for p in selected %}{% include pub.html pub=p %}{% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Technical skills</h2>
+  <dl class="skills">
+    {% for s in site.data.skills %}
+    <dt>{{ s.area }}</dt>
+    <dd>{{ s.items }}</dd>
+    {% endfor %}
+  </dl>
+</section>

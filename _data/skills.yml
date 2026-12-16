@@ -1,0 +1,5 @@
+- area: "Machine learning"
+  items: "Generative AI (diffusion, flow matching), vision foundation models, vision-language models (VLMs), representation and metric learning, dataset distillation, multiple-instance learning, supervised, semi-supervised, and self-supervised learning, fine-tuning, distributed multi-GPU training."
+
+- area: "Programming & tools"
+  items: "Python, PyTorch, Hugging Face Transformers, NumPy, pandas, Git/GitHub, Docker, Kubernetes, ClearML."

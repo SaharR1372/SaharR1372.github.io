@@ -1,0 +1,24 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+lead: Peer-reviewed papers and work under review.
+---
+<p class="section-intro">Citation counts and the most current list are on <a href="{{ site.author.scholar }}">Google Scholar</a>.</p>
+
+{% assign pubs = site.data.publications %}
+{% assign review = pubs | where: "status", "under review" %}
+{% if review.size > 0 %}
+<section>
+  <h2>Under review</h2>
+  <ul class="pubs">{% for p in review %}{% include pub.html pub=p %}{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% assign years = pubs | map: "year" | compact | uniq | sort | reverse %}
+{% for year in years %}
+<section>
+  <h2>{{ year }}</h2>
+  <ul class="pubs">{% for p in pubs %}{% if p.year == year %}{% include pub.html pub=p %}{% endif %}{% endfor %}</ul>
+</section>
+{% endfor %}

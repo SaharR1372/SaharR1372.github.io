@@ -1,0 +1,93 @@
+---
+layout: default
+redirect_from:
+  - /about/
+  - /about.html
+---
+<section class="hero">
+  <div class="hero-text">
+    {% if site.availability and site.availability != "" %}<p class="status"><span class="dot"></span>{{ site.availability }}</p>{% endif %}
+    <h1>{{ site.title }}</h1>
+    <p class="tagline">{{ site.tagline }}</p>
+    <p>
+      I am an applied scientist working on computer vision and generative AI. I earned my
+      Ph.D. in Electrical Engineering from
+      <a href="https://lcsee.statler.wvu.edu/">West Virginia University</a> in December 2026,
+      advised by <a href="https://nassernasrabadi.faculty.wvu.edu/">Prof. Nasser Nasrabadi</a>.
+    </p>
+    <p>
+      Over five years of machine learning research, I have developed and evaluated models for
+      image generation, recognition, and retrieval, in academic research and in industry at
+      <a href="https://cccis.com/">CCC Intelligent Solutions</a> and
+      <a href="https://www.mayoclinic.org/">Mayo Clinic</a>. My work has been published at
+      CVPR, ECCV, and WACV.
+    </p>
+    <p class="actions">
+      <a class="btn primary" href="{{ site.resume | relative_url }}">{% include icon.html name="file" %}Résumé (PDF)</a>
+      <a class="btn" href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %}Email</a>
+      <a class="btn" href="{{ site.author.scholar }}">{% include icon.html name="scholar" %}Scholar</a>
+      <a class="btn" href="{{ site.author.github }}">{% include icon.html name="github" %}GitHub</a>
+      <a class="btn" href="{{ site.author.linkedin }}">{% include icon.html name="linkedin" %}LinkedIn</a>
+    </p>
+  </div>
+  <img class="portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of {{ site.title }}" width="640" height="640">
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div><span class="fact-k">Focus</span><span class="fact-v">Diffusion and flow matching, vision-language models, dataset distillation, face recognition</span></div>
+  <div><span class="fact-k">Publications</span><span class="fact-v">CVPR 2024 and 2025, ECCV 2024, WACV 2023 and 2025</span></div>
+  <div><span class="fact-k">Industry</span><span class="fact-v">CCC Intelligent Solutions (generative AI), Mayo Clinic (medical imaging)</span></div>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <ul class="news">
+    {% for n in site.data.news limit: 4 %}
+    <li><span class="tag">{{ n.date }}</span><div>{{ n.text | markdownify }}</div></li>
+    {% endfor %}
+  </ul>
+  {% if site.data.news.size > 4 %}
+  <details>
+    <summary>Earlier news</summary>
+    <ul class="news">
+      {% for n in site.data.news offset: 4 %}
+      <li><span class="tag">{{ n.date }}</span><div>{{ n.text | markdownify }}</div></li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  {% include experience.html %}
+</section>
+
+<section id="publications">
+  <div class="section-head">
+    <h2>Selected publications</h2>
+    <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
+  </div>
+  <ul class="pubs">
+    {% assign selected = site.data.publications | where: "selected", true %}
+    {% for p in selected %}{% include pub.html pub=p %}{% endfor %}
+  </ul>
+</section>
+
+<section id="projects">
+  <div class="section-head">
+    <h2>Projects</h2>
+    <a class="more" href="{{ '/projects/' | relative_url }}">Project details {% include icon.html name="arrow" %}</a>
+  </div>
+  <p class="section-intro">Two living literature reviews I build and maintain, and one thing I made for fun.</p>
+  <div class="cards">
+    {% for p in site.data.projects %}
+      {% if p.category == "research" %}{% include project.html project=p %}{% else %}{% include project.html project=p wide=true %}{% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  {% include education.html %}
+</section>
